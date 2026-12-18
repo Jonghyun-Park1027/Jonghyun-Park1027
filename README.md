@@ -19,6 +19,10 @@
 
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C816%20hrs%2022%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-259%20hrs%2023%20mins-blue?style=flat)
+
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -60,48 +64,48 @@ Sunday                   133 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    5 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   31.41 % 
-Markdown                 4 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
-Python                   4 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   24.81 % 
-Text                     1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-JavaScript               57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
+Other                    6 hrs 11 mins       █████████░░░░░░░░░░░░░░░░   34.23 % 
+Markdown                 4 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   24.96 % 
+Python                   4 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
+Text                     1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+JavaScript               55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 43 mins      ████████████████████░░░░░   80.53 % 
-Cursor                   3 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
+Claude Code              13 hrs 17 mins      ██████████████████░░░░░░░   73.42 % 
+Cursor                   4 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   26.58 % 
 Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-OCR-webapp               6 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   37.89 % 
-split                    6 hrs 15 mins       █████████░░░░░░░░░░░░░░░░   36.72 % 
-OCR-pipeline-deploy      3 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.21 % 
-driver-review            24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
-proposal                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+split                    7 hrs 55 mins       ███████████░░░░░░░░░░░░░░   43.77 % 
+OCR-webapp               6 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   33.54 % 
+OCR-pipeline-deploy      3 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
+driver-review            24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+proposal                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
 
 💻 Operating System: 
-Linux                    17 hrs 2 mins       █████████████████████████   100.00 % 
+Linux                    18 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 1 min (99.87%)
+⏱ AI Coding Time: 18 hrs 3 mins (99.76%)
 
-✍️ 6,958 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 7,056 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 27,121,535 Input Tokens, 4,589,333 Output Tokens
+🔤 25,793,580 Input Tokens, 4,477,040 Output Tokens
 
-💵 $741.44 Estimated AI Cost This Week
+💵 $728.94 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 121 AI Prompts
+🧠 33 AI Sessions, 137 AI Prompts
 
-Fable                    4,464 lines         ████████████████░░░░░░░░░   64.15 % 
-Opus                     1,885 lines         ███████░░░░░░░░░░░░░░░░░░   27.09 % 
-GPT                      610 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
+Fable                    4,443 lines         ████████████████░░░░░░░░░   62.96 % 
+Opus                     2,004 lines         ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+GPT                      610 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,139 characters per prompt
+📚 Verbose Prompter — average 2,995 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -119,7 +123,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 03:49:46 UTC
+ Last Updated on 18/12/2026 22:16:28 UTC
 <!--END_SECTION:waka-->
 </details>
 
