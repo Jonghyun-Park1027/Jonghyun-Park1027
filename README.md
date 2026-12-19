@@ -19,9 +19,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C816%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C818%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-259%20hrs%2023%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-263%20hrs%205%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -64,48 +64,48 @@ Sunday                   133 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    6 hrs 11 mins       █████████░░░░░░░░░░░░░░░░   34.23 % 
-Markdown                 4 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   24.96 % 
-Python                   4 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
-Text                     1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-JavaScript               55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
+Other                    6 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   32.67 % 
+Markdown                 4 hrs 47 mins       ██████░░░░░░░░░░░░░░░░░░░   25.63 % 
+Python                   4 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
+Text                     1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
+JavaScript               55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 17 mins      ██████████████████░░░░░░░   73.42 % 
-Cursor                   4 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   26.58 % 
+Claude Code              13 hrs 53 mins      ███████████████████░░░░░░   74.22 % 
+Cursor                   4 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   25.77 % 
 Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-split                    7 hrs 55 mins       ███████████░░░░░░░░░░░░░░   43.77 % 
-OCR-webapp               6 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   33.54 % 
-OCR-pipeline-deploy      3 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
-driver-review            24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-proposal                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+split                    8 hrs 18 mins       ███████████░░░░░░░░░░░░░░   44.43 % 
+OCR-webapp               6 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   32.45 % 
+OCR-pipeline-deploy      3 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
+driver-review            24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+proposal                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 
 💻 Operating System: 
-Linux                    18 hrs 6 mins       █████████████████████████   100.00 % 
+Linux                    18 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 3 mins (99.76%)
+⏱ AI Coding Time: 18 hrs 39 mins (99.71%)
 
-✍️ 7,056 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 7,058 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 25,793,580 Input Tokens, 4,477,040 Output Tokens
+🔤 27,737,932 Input Tokens, 4,632,404 Output Tokens
 
-💵 $728.94 Estimated AI Cost This Week
+💵 $761.84 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 137 AI Prompts
+🧠 34 AI Sessions, 141 AI Prompts
 
-Fable                    4,443 lines         ████████████████░░░░░░░░░   62.96 % 
-Opus                     2,004 lines         ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+Fable                    4,443 lines         ████████████████░░░░░░░░░   62.94 % 
+Opus                     2,006 lines         ███████░░░░░░░░░░░░░░░░░░   28.42 % 
 GPT                      610 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,995 characters per prompt
+📚 Verbose Prompter — average 3,078 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -123,7 +123,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 22:16:28 UTC
+ Last Updated on 19/12/2026 21:33:56 UTC
 <!--END_SECTION:waka-->
 </details>
 
