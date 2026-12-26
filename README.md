@@ -64,43 +64,43 @@ Sunday                   133 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    8 hrs 5 mins        █████████░░░░░░░░░░░░░░░░   37.05 % 
-Python                   6 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   31.48 % 
-Markdown                 5 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   25.93 % 
-JSON                     18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
-Git Config               17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
+Python                   6 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   33.46 % 
+Other                    6 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   33.10 % 
+Markdown                 5 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   27.56 % 
+JSON                     18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+Git Config               17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 
 🔥 Editors: 
-Claude Code              12 hrs 5 mins       ██████████████░░░░░░░░░░░   55.36 % 
-Cursor                   8 hrs 23 mins       ██████████░░░░░░░░░░░░░░░   38.39 % 
-Codex Vscode             1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-Obsidian                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Claude Code              12 hrs 5 mins       ███████████████░░░░░░░░░░   58.83 % 
+Cursor                   8 hrs 23 mins       ██████████░░░░░░░░░░░░░░░   40.80 % 
+Obsidian                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Codex Vscode             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 🐱‍💻 Projects: 
-OCR-webapp               9 hrs 26 mins       ███████████░░░░░░░░░░░░░░   43.23 % 
-split                    3 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
-OCR-pipeline-deploy      2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
-wiki                     1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
-rap-recording-analysis   1 hr 49 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
+OCR-webapp               9 hrs 26 mins       ███████████░░░░░░░░░░░░░░   45.95 % 
+split                    3 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+OCR-pipeline-deploy      2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+rap-recording-analysis   1 hr 49 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+wiki                     1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
 
 💻 Operating System: 
-Linux                    16 hrs 48 mins      ███████████████████░░░░░░   76.91 % 
-Windows                  2 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
-Mac                      2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
+Linux                    16 hrs 48 mins      ████████████████████░░░░░   81.74 % 
+Windows                  2 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+Mac                      55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 51 mins (95.44%)
+⏱ AI Coding Time: 19 hrs 34 mins (95.15%)
 
 ✍️ 3,803 lines written by AI, 2,821 lines written by hand (57.41% AI-written)
 
-🔤 12,554,554 Input Tokens, 2,572,918 Output Tokens
+🔤 11,949,159 Input Tokens, 2,534,258 Output Tokens
 
-💵 $339.44 Estimated AI Cost This Week
+💵 $320.82 Estimated AI Cost This Week
 
-🧠 54 AI Sessions, 275 AI Prompts
+🧠 47 AI Sessions, 242 AI Prompts
 
 Fable                    2,900 lines         ███████████████████░░░░░░   75.01 % 
 Opus                     883 lines           ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
@@ -108,7 +108,7 @@ GPT                      83 lines            █░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 ⚖️ Balanced with AI — 57.41% of written lines came from AI
-📚 Verbose Prompter — average 2,758 characters per prompt
+📚 Verbose Prompter — average 2,541 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 57.87% of changed lines were hand-edited
 ```
@@ -126,7 +126,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 23:06:46 UTC
+ Last Updated on 26/12/2026 22:14:16 UTC
 <!--END_SECTION:waka-->
 </details>
 
