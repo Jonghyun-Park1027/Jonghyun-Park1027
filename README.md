@@ -19,9 +19,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C841%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C843%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-296%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-298%20hrs%2032%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -29,7 +29,7 @@
 
 > 📦 321.0 kB Used in GitHub's Storage 
  > 
-> 🏆 6 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -64,52 +64,55 @@ Sunday                   133 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Python                   6 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   33.46 % 
-Other                    5 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   32.96 % 
-Markdown                 5 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   28.16 % 
-JavaScript               26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
-JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Other                    8 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   36.27 % 
+Markdown                 7 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   31.74 % 
+Python                   6 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   26.10 % 
+JSON                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+JavaScript               26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 16 mins      █████████████████████░░░░   84.59 % 
-Cursor                   2 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
-Cursor Agent             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Claude Code              16 hrs 52 mins      ██████████████████░░░░░░░   72.93 % 
+Codex Vscode             3 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+Cursor                   2 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+Cursor Agent             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
+Terminal                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🐱‍💻 Projects: 
-OCR-webapp               6 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   33.52 % 
-OCR-pipeline-deploy      3 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
-split                    2 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
-wiki                     2 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-rap-recording-analysis   1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+wiki                     6 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   26.09 % 
+OCR-webapp               5 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   25.80 % 
+OCR-pipeline-deploy      4 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
+split                    2 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
+rap-recording-analysis   1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
 
 💻 Operating System: 
-Linux                    13 hrs 58 mins      ███████████████████░░░░░░   77.45 % 
-Windows                  4 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   22.55 % 
+Linux                    14 hrs 13 mins      ███████████████░░░░░░░░░░   61.50 % 
+Mac                      5 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   22.37 % 
+Windows                  3 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 48 mins (98.69%)
+⏱ AI Coding Time: 22 hrs 50 mins (98.72%)
 
-✍️ 4,562 lines written by AI, 979 lines written by hand (82.33% AI-written)
+✍️ 4,815 lines written by AI, 979 lines written by hand (83.1% AI-written)
 
-🔤 9,882,204 Input Tokens, 2,381,356 Output Tokens
+🔤 12,877,011 Input Tokens, 2,705,345 Output Tokens
 
-💵 $290.69 Estimated AI Cost This Week
+💵 $332.68 Estimated AI Cost This Week
 
-🧠 55 AI Sessions, 195 AI Prompts
+🧠 87 AI Sessions, 303 AI Prompts
 
-Fable                    4,077 lines         ██████████████████████░░░   89.37 % 
-Opus                     478 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
-GPT                      7 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Fable                    4,077 lines         █████████████████████░░░░   84.67 % 
+Opus                     729 lines           ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
+GPT                      9 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 82.33% of written lines came from AI
-📄 Detailed Prompter — average 1,493 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 18.14% of changed lines were hand-edited
+🤖 AI-Driven — 83.1% of written lines came from AI
+📚 Verbose Prompter — average 2,468 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 17.35% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Jupyter Notebook** 
@@ -125,7 +128,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:48:51 UTC
+ Last Updated on 01/01/2027 23:56:41 UTC
 <!--END_SECTION:waka-->
 </details>
 
